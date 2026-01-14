@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.min.css?_v=20260115013227">
+    <title></title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
+<header class="header">
+  <div class="header__container">
+    <div class="header__wrapper">
+      <a class="custom-logo-link" href="index.html">
+        <picture><source srcset="img/logo.webp" type="image/webp"><img src="img/logo.png" alt="Pro.UD"></picture>
+      </a>
+      <button type="button" class="icon-menu" aria-label="Меню" aria-expanded="false">
+        <span></span>
+      </button>
+      <div class="header__menu menu">
+        <div class="menu__body">
+          <nav class="menu__nav" aria-label="Головне меню">
+            <ul class="menu__list">
+              <li class="menu__item"><a href="index.html">Головна</a></li>
+              <li class="menu__item"><a href="about.html">Про нас</a></li>
+              <li class="menu__item"><a href="services.html">Послуги</a></li>
+              <li class="menu__item"><a href="news.html">Новини</a></li>
+              <li class="menu__item"><a href="resource.html">Корисні ресурси</a></li>
+              <li class="menu__item"><a href="contacts.html">Контакти</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="header__inner" data-da=".menu__body,991.98,2">
+
+        <!-- <div class="dropdown__lang dropdown" role="combobox" aria-haspopup="listbox" aria-expanded="false"
+          aria-owns="lang-list"> <button class="dropdown__button _icon-world" id="dropdown-lang-btn"
+            aria-labelledby="dropdown-lang-btn" aria-controls="lang-list" type="button"> UK </button>
+          <ul class="dropdown__list" id="lang-list" role="listbox" tabindex="-1">
+            <li class="dropdown__list-item" role="option" data-value="1" aria-selected="true"> <a
+                class="dropdown__list-link" href="#">UK</a> </li>
+            <li class="dropdown__list-item" role="option" data-value="2"> <a class="dropdown__list-link" href="#">EN</a>
+            </li>
+          </ul> <input type="hidden" name="select-category" class="dropdown__input-hidden">
+        </div> -->
+
+
+        <div class="dropdown__lang dropdown">
+          <button class="dropdown__button _icon-world" id="dropdown-lang-btn" aria-haspopup="true" aria-expanded="false"
+            aria-controls="lang-list" type="button">
+            UK
+          </button>
+
+          <div class="dropdown__list" id="lang-list" role="menu" aria-labelledby="dropdown-lang-btn">
+            <a class="dropdown__list-item dropdown__list-link" href="#" role="menuitem" data-value="1"
+              aria-current="true">UK</a>
+            <a class="dropdown__list-item dropdown__list-link" href="#" role="menuitem" data-value="2">EN</a>
+          </div>
+
+          <input type="hidden" name="select-category" class="dropdown__input-hidden">
+        </div>
+
+
+
+
+
+        <div class="header-search">
+          <button class="search-toggle _icon-search" aria-label="Відкрити пошук" aria-expanded="false"
+            aria-controls="site-search">
+          </button>
+          <div class="search-box" id="site-search">
+            <form action="/" method="get" role="search" aria-label="Пошук по сайту">
+              <label for="header-search-input" class="sr-only">Пошук</label>
+              <input type="text" id="header-search-input" name="s" placeholder="Пошук..." />
+              <button type="submit">OK</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+    <main class="page" id="main-content">
+      <section class="page__contacts contacts">
+        <div class="contacts__container">
+          <div class="contacts__body">
+            <h1 class="contacts__title title">Контакти</h1>
+            <div class="contacts__content">
+              <a class="contacts__email" href="mailto:info@proud.org.u">E-mail: info@proud.org.ua</a>
+              <p class="contacts__text">Ми прагнемо робити середовища, продукти, інформацію та послуги такими, щоб ними
+                могли користуватися люди з різними
+                можливостями — фізичними, сенсорними, когнітивними, віковими — без потреби в дорогих адаптаціях чи
+                спеціальних рішеннях.</p>
+              <div class="contacts__social social-contacts">
+                <h2 class="social-contacts__title">Слідкуйте за нами в соцмережах:</h2>
+                <ul class="social-contacts__list" aria-label="Social media">
+                  <li class="social__item">
+                    <a href="#" aria-label="Facebook">
+                      <img src="img/social/facebook.svg" alt="">
+                    </a>
+                  </li>
+                  <li class="social__item">
+                    <a href="#" aria-label="Instagram">
+                      <img src="img/social/insta.svg" alt="">
+                    </a>
+                  </li>
+                  <li class="social__item">
+                    <a href="#" aria-label="YouTube">
+                      <img src="img/social/yt.svg" alt="">
+                    </a>
+                  </li>
+                  <li class="social__item">
+                    <a href="#" aria-label="TikTok">
+                      <img src="img/social/tt.svg" alt="">
+                    </a>
+                  </li>
+                  <li class="social__item">
+                    <a href="#" aria-label="Twitter">
+                      <img src="img/social/x.svg" alt="">
+                    </a>
+                  </li>
+                  <li class="social__item">
+                    <a href="#" aria-label="WhatsApp">
+                      <img src="img/social/whatsapp.svg" alt="">
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="contacts__inner">
+              <h3 class="contacts__form-title">Форма зворотного зв’язку</h3>
+
+              <form class="contacts__form form-contacts">
+
+                <div class="form__item">
+                  <label for="formName" class="visually-hidden">Ім’я</label>
+                  <input id="formName" type="text" name="name" class="form__input" placeholder="Ім’я" required>
+                </div>
+
+                <div class="form__item">
+                  <label for="formEmail" class="visually-hidden">E-mail</label>
+                  <input id="formEmail" type="email" name="email" class="form__input" placeholder="E-mail" required>
+                </div>
+
+                <div class="form__item">
+                  <label for="formMessage" class="visually-hidden">Повідомлення</label>
+                  <textarea id="formMessage" name="message" class="form__input" placeholder="Повідомлення"></textarea>
+                </div>
+
+                <div class="form-contacts__button">
+                  <label class="form-contacts__agree">
+                    <input type="checkbox" name="agree" required>
+                    <span>
+                      Я погоджуюсь на обробку моїх персональних даних
+                      <a href="privacy-policy.html" target="_blank">Політика конфіденційності</a>
+                    </span>
+                  </label>
+                  <button type="submit" class="form__button btn-litle">Відправити</button>
+                </div>
+
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+  <div class="footer__container">
+    <div class="footer__body">
+      <nav class="footer-nav" aria-label="Footer menu">
+        <ul class="footer-nav__list">
+          <li class="footer-nav__item"><a href="index.html">Головна</a></li>
+          <li class="footer-nav__item"><a href="about.html">Про нас</a></li>
+          <li class="footer-nav__item"><a href="services.html">Послуги</a></li>
+          <li class="footer-nav__item"><a href="news.html">Новини</a></li>
+          <li class="footer-nav__item"><a href="resource.html">Корисні ресурси</a></li>
+          <li class="footer-nav__item"><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <ul class="footer__social social" aria-label="Social media">
+        <li class="social__item">
+          <a href="#" aria-label="Facebook">
+            <img src="img/social/facebook.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="Instagram">
+            <img src="img/social/insta.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="YouTube">
+            <img src="img/social/yt.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="TikTok">
+            <img src="img/social/tt.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="Twitter">
+            <img src="img/social/x.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="WhatsApp">
+            <img src="img/social/whatsapp.svg" alt="">
+          </a>
+        </li>
+      </ul>
+      <div class="footer__email">
+        <a href="mailto:info@proud.org.u">info@proud.org.ua</a>
+      </div>
+      <div class="footer__support support-footer">
+        <ul class="support-footer__logo">
+          <li>
+            <picture><source srcset="img/support/01.webp" type="image/webp"><img src="img/support/01.png" alt="#" loading="lazy"></picture>
+          </li>
+          <li>
+            <picture><source srcset="img/support/02.webp" type="image/webp"><img src="img/support/02.png" alt="#" loading="lazy"></picture>
+          </li>
+          <li>
+            <picture><source srcset="img/support/03.webp" type="image/webp"><img src="img/support/03.png" alt="#" loading="lazy"></picture>
+          </li>
+          <li>
+            <picture><source srcset="img/support/04.webp" type="image/webp"><img src="img/support/04.png" alt="#" loading="lazy"></picture>
+          </li>
+        </ul>
+
+      </div>
+      <div class="support-footer__text">
+        Цей вебсайт  ГО  « ПРО.УД/УНІВЕРСАЛЬНИЙ ДИЗАЙН» зроблений за підтримки «Дому громадянського суспільства» ІСАР
+        Єднання,
+        який працює в межах проєкту «Сильне громадянське суспільство України - рушій реформ і демократії» за
+        фінансування
+        Норвегії та Швеції. Зміст публікації є відповідальністю ГО/БО «Назва вашої організації» та не є відображенням
+        поглядів
+        урядів Норвегії, Швеції або ІСАР Єднання.
+      </div>
+    </div>
+  </div>
+
+</footer>
+  </div>
+  
+  
+  
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js?_v=20260115013227"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/app.min.js?_v=20260115013227"></script>
+</body>
+
+</html>

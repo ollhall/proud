@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.min.css?_v=20260115013227">
+    <title></title>
+</head>
+
+<body>
+  <div class="wrapper">
+    <a class="skip-link" href="#main-content">Перейти до основного вмісту</a>
+<header class="header">
+  <div class="header__container">
+    <div class="header__wrapper">
+      <a class="custom-logo-link" href="index.html">
+        <picture><source srcset="img/logo.webp" type="image/webp"><img src="img/logo.png" alt="Pro.UD"></picture>
+      </a>
+      <button type="button" class="icon-menu" aria-label="Меню" aria-expanded="false">
+        <span></span>
+      </button>
+      <div class="header__menu menu">
+        <div class="menu__body">
+          <nav class="menu__nav" aria-label="Головне меню">
+            <ul class="menu__list">
+              <li class="menu__item"><a href="index.html">Головна</a></li>
+              <li class="menu__item"><a href="about.html">Про нас</a></li>
+              <li class="menu__item"><a href="services.html">Послуги</a></li>
+              <li class="menu__item"><a href="news.html">Новини</a></li>
+              <li class="menu__item"><a href="resource.html">Корисні ресурси</a></li>
+              <li class="menu__item"><a href="contacts.html">Контакти</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="header__inner" data-da=".menu__body,991.98,2">
+
+        <!-- <div class="dropdown__lang dropdown" role="combobox" aria-haspopup="listbox" aria-expanded="false"
+          aria-owns="lang-list"> <button class="dropdown__button _icon-world" id="dropdown-lang-btn"
+            aria-labelledby="dropdown-lang-btn" aria-controls="lang-list" type="button"> UK </button>
+          <ul class="dropdown__list" id="lang-list" role="listbox" tabindex="-1">
+            <li class="dropdown__list-item" role="option" data-value="1" aria-selected="true"> <a
+                class="dropdown__list-link" href="#">UK</a> </li>
+            <li class="dropdown__list-item" role="option" data-value="2"> <a class="dropdown__list-link" href="#">EN</a>
+            </li>
+          </ul> <input type="hidden" name="select-category" class="dropdown__input-hidden">
+        </div> -->
+
+
+        <div class="dropdown__lang dropdown">
+          <button class="dropdown__button _icon-world" id="dropdown-lang-btn" aria-haspopup="true" aria-expanded="false"
+            aria-controls="lang-list" type="button">
+            UK
+          </button>
+
+          <div class="dropdown__list" id="lang-list" role="menu" aria-labelledby="dropdown-lang-btn">
+            <a class="dropdown__list-item dropdown__list-link" href="#" role="menuitem" data-value="1"
+              aria-current="true">UK</a>
+            <a class="dropdown__list-item dropdown__list-link" href="#" role="menuitem" data-value="2">EN</a>
+          </div>
+
+          <input type="hidden" name="select-category" class="dropdown__input-hidden">
+        </div>
+
+
+
+
+
+        <div class="header-search">
+          <button class="search-toggle _icon-search" aria-label="Відкрити пошук" aria-expanded="false"
+            aria-controls="site-search">
+          </button>
+          <div class="search-box" id="site-search">
+            <form action="/" method="get" role="search" aria-label="Пошук по сайту">
+              <label for="header-search-input" class="sr-only">Пошук</label>
+              <input type="text" id="header-search-input" name="s" placeholder="Пошук..." />
+              <button type="submit">OK</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+    <main class="page" id="main-content">
+      <section class="page__news news">
+        <div class="news__container">
+          <h1 class="news__title title">Новини</h1>
+          <ul class="news__list">
+            <li class="news__item">
+              <article class="card__item item-card">
+                <a class="item-card__body" href="single-news.html">
+                  <figure class="item-card__images-ibg">
+                    <picture><source srcset="img/news/04.webp" type="image/webp"><img src="img/news/04.jpg" alt="" loading="lazy"></picture>
+                  </figure>
+                  <div class="item-card__content">
+                    <h2 class="item-card__title">Освітній серіал «Простою мовою»</h2>
+                    <time class="item-card__data" datetime="2024-11-24">
+                      24.11.2024
+                    </time>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li class="news__item">
+              <article class="card__item item-card">
+                <a class="item-card__body" href="single-news.html">
+                  <figure class="item-card__images-ibg">
+                    <picture><source srcset="img/news/05.webp" type="image/webp"><img src="img/news/05.jpg" alt="" loading="lazy"></picture>
+                  </figure>
+                  <div class="item-card__content">
+                    <h2 class="item-card__title">Відкриваємо набір до Школи Універсального Дизайну!</h2>
+                    <time class="item-card__data" datetime="2024-11-24">
+                      24.11.2024
+                    </time>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li class="news__item">
+              <article class="card__item item-card">
+                <a class="item-card__body" href="single-news.html">
+                  <figure class="item-card__images-ibg">
+                    <picture><source srcset="img/news/06.webp" type="image/webp"><img src="img/news/06.jpg" alt="" loading="lazy"></picture>
+                  </figure>
+                  <div class="item-card__content">
+                    <h2 class="item-card__title">Інклюзивність міста: старі проблеми та нові виклики.</h2>
+                    <time class="item-card__data" datetime="2024-11-24">
+                      24.11.2024
+                    </time>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li class="news__item">
+              <article class="card__item item-card">
+                <a class="item-card__body" href="#">
+                  <figure class="item-card__images-ibg">
+                    <picture><source srcset="img/news/04.webp" type="image/webp"><img src="img/news/04.jpg" alt="" loading="lazy"></picture>
+                  </figure>
+                  <div class="item-card__content">
+                    <h2 class="item-card__title">Освітній серіал «Простою мовою»</h2>
+                    <time class="item-card__data" datetime="2024-11-24">
+                      24.11.2024
+                    </time>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li class="news__item">
+              <article class="card__item item-card">
+                <a class="item-card__body" href="#">
+                  <figure class="item-card__images-ibg">
+                    <picture><source srcset="img/news/05.webp" type="image/webp"><img src="img/news/05.jpg" alt="" loading="lazy"></picture>
+                  </figure>
+                  <div class="item-card__content">
+                    <h2 class="item-card__title">Відкриваємо набір до Школи Універсального Дизайну!</h2>
+                    <time class="item-card__data" datetime="2024-11-24">
+                      24.11.2024
+                    </time>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li class="news__item">
+              <article class="card__item item-card">
+                <a class="item-card__body" href="#">
+                  <figure class="item-card__images-ibg">
+                    <picture><source srcset="img/news/06.webp" type="image/webp"><img src="img/news/06.jpg" alt="" loading="lazy"></picture>
+                  </figure>
+                  <div class="item-card__content">
+                    <h2 class="item-card__title">Інклюзивність міста: старі проблеми та нові виклики.</h2>
+                    <time class="item-card__data" datetime="2024-11-24">
+                      24.11.2024
+                    </time>
+                  </div>
+                </a>
+              </article>
+            </li>
+          </ul>
+          <div class="news__pagging pagging">
+            <ul class="pagging__list">
+              <li class="pagging__item _active">
+                <a class="pagging__link" href="#">1</a>
+              </li>
+              <li class="pagging__item">
+                <a class="pagging__link _active" href="#">2</a>
+              </li>
+              <li class="pagging__item">
+                <a class="pagging__link" href="#">3</a>
+              </li>
+
+              <li class="pagging__item">
+                <a class="pagging__link" href="#">...</a>
+              </li>
+              <li class="pagging__item">
+                <a class="pagging__link" href="#">123</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+  <div class="footer__container">
+    <div class="footer__body">
+      <nav class="footer-nav" aria-label="Footer menu">
+        <ul class="footer-nav__list">
+          <li class="footer-nav__item"><a href="index.html">Головна</a></li>
+          <li class="footer-nav__item"><a href="about.html">Про нас</a></li>
+          <li class="footer-nav__item"><a href="services.html">Послуги</a></li>
+          <li class="footer-nav__item"><a href="news.html">Новини</a></li>
+          <li class="footer-nav__item"><a href="resource.html">Корисні ресурси</a></li>
+          <li class="footer-nav__item"><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <ul class="footer__social social" aria-label="Social media">
+        <li class="social__item">
+          <a href="#" aria-label="Facebook">
+            <img src="img/social/facebook.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="Instagram">
+            <img src="img/social/insta.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="YouTube">
+            <img src="img/social/yt.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="TikTok">
+            <img src="img/social/tt.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="Twitter">
+            <img src="img/social/x.svg" alt="">
+          </a>
+        </li>
+        <li class="social__item">
+          <a href="#" aria-label="WhatsApp">
+            <img src="img/social/whatsapp.svg" alt="">
+          </a>
+        </li>
+      </ul>
+      <div class="footer__email">
+        <a href="mailto:info@proud.org.u">info@proud.org.ua</a>
+      </div>
+      <div class="footer__support support-footer">
+        <ul class="support-footer__logo">
+          <li>
+            <picture><source srcset="img/support/01.webp" type="image/webp"><img src="img/support/01.png" alt="#" loading="lazy"></picture>
+          </li>
+          <li>
+            <picture><source srcset="img/support/02.webp" type="image/webp"><img src="img/support/02.png" alt="#" loading="lazy"></picture>
+          </li>
+          <li>
+            <picture><source srcset="img/support/03.webp" type="image/webp"><img src="img/support/03.png" alt="#" loading="lazy"></picture>
+          </li>
+          <li>
+            <picture><source srcset="img/support/04.webp" type="image/webp"><img src="img/support/04.png" alt="#" loading="lazy"></picture>
+          </li>
+        </ul>
+
+      </div>
+      <div class="support-footer__text">
+        Цей вебсайт  ГО  « ПРО.УД/УНІВЕРСАЛЬНИЙ ДИЗАЙН» зроблений за підтримки «Дому громадянського суспільства» ІСАР
+        Єднання,
+        який працює в межах проєкту «Сильне громадянське суспільство України - рушій реформ і демократії» за
+        фінансування
+        Норвегії та Швеції. Зміст публікації є відповідальністю ГО/БО «Назва вашої організації» та не є відображенням
+        поглядів
+        урядів Норвегії, Швеції або ІСАР Єднання.
+      </div>
+    </div>
+  </div>
+
+</footer>
+  </div>
+  
+  
+  
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js?_v=20260115013227"
+    integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/app.min.js?_v=20260115013227"></script>
+</body>
+
+</html>
